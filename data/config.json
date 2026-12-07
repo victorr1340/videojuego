@@ -1,0 +1,128 @@
+{
+  "AI_DIFFICULTY": {
+    "easy": {
+      "speedFactor": 0.75,
+      "reactionTime": 0.3,
+      "shootDistance": 260,
+      "chargeTime": 0.1
+    },
+    "normal": {
+      "speedFactor": 0.88,
+      "reactionTime": 0.15,
+      "shootDistance": 340,
+      "chargeTime": 0.25
+    },
+    "hard": {
+      "speedFactor": 1,
+      "reactionTime": 0.06,
+      "shootDistance": 420,
+      "chargeTime": 0.4
+    }
+  },
+  "BALL_SETTINGS": {
+    "radius": 9,
+    "damping": 0.99,
+    "inverseMass": 1,
+    "bounce": 0.5,
+    "wallBounce": 1,
+    "maxSpeed": 12
+  },
+  "CANVAS_SIZE": {
+    "width": 1000,
+    "height": 600
+  },
+  "FIELD_PRESETS": {
+    "1": {
+      "width": 620,
+      "height": 320,
+      "goalWidth": 110
+    },
+    "2": {
+      "width": 780,
+      "height": 380,
+      "goalWidth": 130
+    },
+    "3": {
+      "width": 900,
+      "height": 440,
+      "goalWidth": 150
+    }
+  },
+  "FIELD_SETTINGS": {
+    "outerMargin": 50,
+    "goalDepth": 30,
+    "postRadius": 6,
+    "centerCircleRadius": 60
+  },
+  "KEY_BINDINGS": {
+    "player1": {
+      "up": [
+        "KeyW"
+      ],
+      "down": [
+        "KeyS"
+      ],
+      "left": [
+        "KeyA"
+      ],
+      "right": [
+        "KeyD"
+      ],
+      "kick": [
+        "Space",
+        "KeyX"
+      ]
+    },
+    "player2": {
+      "up": [
+        "ArrowUp"
+      ],
+      "down": [
+        "ArrowDown"
+      ],
+      "left": [
+        "ArrowLeft"
+      ],
+      "right": [
+        "ArrowRight"
+      ],
+      "kick": [
+        "Enter",
+        "NumpadEnter",
+        "Numpad0",
+        "KeyL"
+      ]
+    }
+  },
+  "KICK_SETTINGS": {
+    "minPower": 4,
+    "maxPower": 7,
+    "maxChargeTime": 0.8,
+    "reach": 4,
+    "cooldown": 0.15
+  },
+  "MATCH_SETTINGS": {
+    "goalCelebrationTime": 2,
+    "kickoffFreezeTime": 1
+  },
+  "PHYSICS_SETTINGS": {
+    "ticksPerSecond": 60
+  },
+  "PLAYER_SETTINGS": {
+    "radius": 15,
+    "acceleration": 0.11,
+    "chargingAcceleration": 0.08,
+    "damping": 0.96,
+    "inverseMass": 0.5,
+    "bounce": 0.5,
+    "skinColor": "#1f2933"
+  },
+  "TEAMS": {
+    "LEFT": "left",
+    "RIGHT": "right"
+  },
+  "TEAM_COLORS": {
+    "left": "#e5484d",
+    "right": "#3e8ef7"
+  }
+}

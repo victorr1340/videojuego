@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futchibol</title>
+  <link rel="icon" href="resources/images/ball.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <main id="game-container">
+    <div id="hud" class="hidden">
+      <span class="team-label team-left">ROJO</span>
+      <span id="score-left" class="score">0</span>
+      <span id="timer">3:00</span>
+      <span id="score-right" class="score">0</span>
+      <span class="team-label team-right">AZUL</span>
+    </div>
+
+    <div id="canvas-wrapper">
+      <canvas id="game-canvas"></canvas>
+
+      <section id="main-menu" class="overlay">
+        <h1>Futchibol</h1>
+        <form id="settings-form">
+          <label>Modo
+            <select name="teamSize">
+              <option value="1">1 vs 1</option>
+              <option value="2">2 vs 2</option>
+              <option value="3" selected>3 vs 3</option>
+            </select>
+          </label>
+          <label>Jugadores
+            <select name="mode">
+              <option value="ai">1 jugador vs IA</option>
+              <option value="local">2 jugadores (mismo teclado)</option>
+            </select>
+          </label>
+          <label>Duración
+            <select name="duration">
+              <option value="3" selected>3 minutos</option>
+              <option value="5">5 minutos</option>
+            </select>
+          </label>
+          <label>Límite de goles
+            <select name="goalLimit">
+              <option value="0" selected>Sin límite</option>
+              <option value="3">3 goles</option>
+              <option value="5">5 goles</option>
+              <option value="10">10 goles</option>
+            </select>
+          </label>
+          <label>Dificultad IA
+            <select name="difficulty">
+              <option value="easy">Fácil</option>
+              <option value="normal" selected>Normal</option>
+              <option value="hard">Difícil</option>
+            </select>
+          </label>
+          <button type="submit">Jugar</button>
+        </form>
+        <div class="controls-help">
+          <p><strong>P1:</strong> WASD para moverse · Espacio / X para chutar (mantén para más fuerza)</p>
+          <p><strong>P2:</strong> Flechas para moverse · Enter / L para chutar</p>
+          <p>ESC pausa · M silencia</p>
+        </div>
+      </section>
+
+      <section id="pause-menu" class="overlay hidden">
+        <h2>Pausa</h2>
+        <button id="resume-button">Continuar</button>
+        <button id="pause-quit-button" class="secondary">Salir al menú</button>
+      </section>
+
+      <section id="game-over" class="overlay hidden">
+        <h2 id="result-title"></h2>
+        <p id="result-score" class="result-score"></p>
+        <button id="restart-button">Jugar otra vez</button>
+        <button id="menu-button" class="secondary">Menú principal</button>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>
